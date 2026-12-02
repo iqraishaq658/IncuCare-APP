@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Outer Shield / Incubator Housing -->
+    <path
+        android:fillColor="#14382F"
+        android:pathData="M24,4 L38,9 V22 C38,31.5 32,39.5 24,43 C16,39.5 10,31.5 10,22 V9 L24,4 Z" />
+
+    <!-- Outer Glow Border -->
+    <path
+        android:strokeColor="#00E6A5"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M24,4 L38,9 V22 C38,31.5 32,39.5 24,43 C16,39.5 10,31.5 10,22 V9 L24,4 Z" />
+
+    <!-- Central Glowing Egg -->
+    <path
+        android:fillColor="#FF9F43"
+        android:pathData="M24,14 C28.5,14 31.5,19 31.5,24.5 C31.5,30 28,33 24,33 C20,33 16.5,30 16.5,24.5 C16.5,19 19.5,14 24,14 Z" />
+
+    <!-- Inner Embryo / Heat Spark Core -->
+    <path
+        android:fillColor="#00E6A5"
+        android:pathData="M24,20 C25.8,20 27,22.2 27,24.5 C27,26.8 25.8,28 24,28 C22.2,28 21,26.8 21,24.5 C21,22.2 22.2,20 24,20 Z" />
+
+    <!-- Temperature Pulse Ring -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M18,24.5 C18,21 20.5,17 24,17" />
+</vector>
